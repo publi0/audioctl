@@ -1,4 +1,4 @@
-module audioctl
+module github.com/publi0/audioctl
 
 go 1.24.5
 
